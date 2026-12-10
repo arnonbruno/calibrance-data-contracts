@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these shared schemas, please cite the repository."
+type: software
+title: "Calibrance Data Contracts"
+authors:
+  - name: Calibrance
+repository-code: "https://github.com/arnonbruno/calibrance-data-contracts"
+license: MIT

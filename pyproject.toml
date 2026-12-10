@@ -36,7 +36,7 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/arnon-bruno/calibrance-data-contracts"
+Repository = "https://github.com/arnonbruno/calibrance-data-contracts"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/calibrance_data_contracts"]
